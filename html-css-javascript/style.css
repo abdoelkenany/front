@@ -1,0 +1,357 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  display: flex;
+}
+
+.menu {
+  width: 65px;
+  height: 100vh;
+  background: #fff;
+  padding: 5px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  border-right: 1px solid #ddd;
+  overflow: hidden;
+  transition: 0.5s;
+}
+.menu:hover,
+.menu.active {
+  width: 220px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  transition: width 0.3s;
+}
+
+.menu ul {
+  list-style: none;
+  height: 100%;
+  position: relative;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.profile h2 {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.3;
+}
+
+.img-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #ddd;
+  flex-shrink: 0;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.menu li a {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 12px 15px;
+  margin: 8px 0;
+  border-radius: 8px;
+  color: #333;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu li a:hover {
+  background-color: #f0e6d8;
+  transform: translateX(5px);
+}
+
+.menu li a i {
+  font-size: 25px;
+}
+
+.logout {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+.content {
+  margin-left: 65px;
+  padding: 20px;
+  width: calc(100% - 65px);
+}
+.title-info {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 5px;
+  font-size: 30px;
+}
+.cards {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card .box h1 {
+  font-size: 32px;
+  color: #333;
+}
+
+.card .box h3 {
+  font-size: 16px;
+  color: #777;
+  margin-top: 5px;
+}
+
+.icon-case {
+  font-size: 40px;
+  color: #cfa86a;
+}
+
+@media (max-width: 768px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+.table-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.table-box h3 {
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #f5f5f5;
+}
+
+.active {
+  color: green;
+  font-weight: bold;
+}
+
+.pending {
+  color: orange;
+  font-weight: bold;
+}
+
+.inactive {
+  color: red;
+  font-weight: bold;
+}
+
+.progress-section {
+  margin-top: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.progress-section h3 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.progress-box {
+  margin-bottom: 20px;
+}
+
+.progress-box p {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #555;
+}
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background-color: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 10px;
+  transition: 0.4s;
+}
+
+.progress-bar.server {
+  width: 70%;
+  background-color: #3498db;
+}
+
+.progress-bar.sales {
+  width: 45%;
+  background-color: #e67e22;
+}
+
+.progress-bar.users {
+  width: 85%;
+  background-color: #2ecc71;
+}
+
+.progress-box:hover .progress-bar {
+  filter: brightness(1.1);
+}
+.activity-section {
+  margin-top: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.activity-section h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.activity-list {
+  list-style: none;
+}
+
+.activity-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+  color: #555;
+}
+
+.activity-list li:last-child {
+  border-bottom: none;
+}
+
+.activity-list small {
+  margin-left: auto;
+  color: #999;
+  font-size: 12px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot.green {
+  background: #2ecc71;
+}
+.dot.blue {
+  background: #3498db;
+}
+.dot.orange {
+  background: #e67e22;
+}
+.dot.red {
+  background: #e74c3c;
+}
+
+.glass-banner {
+  margin-top: 30px;
+  padding: 25px;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.glass-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.glass-item:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-4px);
+}
+
+.glass-item i {
+  font-size: 32px;
+  color: #cfa86a;
+}
+
+.glass-item h4 {
+  font-size: 14px;
+  color: #333;
+}
+
+.glass-item p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+}
